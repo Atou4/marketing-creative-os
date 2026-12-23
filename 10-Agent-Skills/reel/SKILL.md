@@ -5,7 +5,7 @@ description: Create a short-form Reel/TikTok/Short with script and shot list.
 # Reel
 
 ## Mandatory context
-Read `01-Brand-Brain/MASTER-CONTEXT.md`, relevant `02-Product-Marketing/` notes, and project context first.
+Read `01-Brand-Brain/MASTER-CONTEXT.md`, then only the selected brand’s context, relevant proof and approved corrections. Without a selected brand, stay generic. For channel work use `06-Platforms/Channel-Directions.md` and the relevant destination note.
 
 ## Truth
 Never invent claims, testimonials, data, customer stories, partnerships, or product behavior.
@@ -18,3 +18,7 @@ Never invent claims, testimonials, data, customer stories, partnerships, or prod
 6. Generate/film, then edit.
 7. Inspect first frame and muted playback.
 8. Run truth, brand, pacing, artifact, and platform QA.
+
+## Handoff
+
+Pair each candidate opening with a visible payoff and choose one before motion work. Show the first frame, proof frame and end card as a sequence. Tag every shot as real capture, licensed, synthetic or pending. Use `10-Agent-Skills/video-production/SKILL.md` for actual exports. Flag what was only storyboarded.

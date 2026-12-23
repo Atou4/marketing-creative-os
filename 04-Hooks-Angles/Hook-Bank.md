@@ -1,7 +1,7 @@
 ---
 title: Hook Bank
 tags: [marketing,creative-os]
-updated: 2026-09-06
+updated: 2026-12-22
 ---
 
 # Hook Bank
@@ -11,3 +11,5 @@ updated: 2026-09-06
 | | | | | | | | | |
 
 Keep proven hooks and failed hooks. A hook bank is useful only if performance and context are attached.
+
+In a private copy, record the channel, hook ID, exact payoff, controlled variable, distribution, denominator and elapsed window. Keep editorial preference separate from measured outcomes. See [[Templates/Production-Log]].

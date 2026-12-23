@@ -53,7 +53,7 @@
       <div class="eyebrow">Marketing Creative OS · Guidebook</div>
       <h1>Turn brand knowledge into better creative.</h1>
       <p class="lede">A practical, nontechnical guide to using this Obsidian vault with Claude, Codex, or any local CLI agent. Search first, create second, and keep the learning.</p>
-      <div class="actions"><a class="button" href="README.md">Open the Markdown README</a><a class="button alt" href="13-Projects/Nursery-Pro/">Open Nursery Pro project</a></div>
+      <div class="actions"><a class="button" href="README.md">Open the Markdown README</a><a class="button alt" href="00-Home/Content-Studio.md">Open Content Studio</a></div>
     </div>
   </header>
   <nav><div class="wrap"><a href="#start">Start</a><a href="#cli">Use with CLI</a><a href="#prompts">Prompt library</a><a href="#skills">Skills</a><a href="#rules">Approval rules</a><a href="#session">After a session</a></div></nav>
@@ -61,6 +61,7 @@
   <main class="wrap">
     <section id="start">
       <h2>Start here</h2>
+      <p><a href="09-Agent-Workflows/Campaign-Run.md">Run a campaign</a> · <a href="06-Platforms/Channel-Directions.md">Nine channel examples</a> · <a href="12-Research/Ronin-and-Herk.md">Ronin and Nate Herk compared</a></p>
       <p>Open the vault in Obsidian, or give its folder to your agent. Read context before requesting creative.</p>
       <ol>
         <li>Open <a href="00-Home/Quickstart.md">00-Home/Quickstart</a>.</li>
@@ -69,22 +70,22 @@
         <li>Ask the agent to search the vault and cite the notes it used.</li>
       </ol>
       <div class="callout"><strong>Core loop:</strong> search the vault → choose a goal → choose an audience → choose an angle → write a brief → create → review → approve → publish → record what was learned.</div>
-      <p>For Nursery Pro, begin with <a href="01-Brand-Brain/Nursery-Pro-Brand-Identity.md">Nursery Pro Brand Identity</a>, then read the project brief, content pillars, matrix, and creative direction in <a href="13-Projects/Nursery-Pro/">13-Projects/Nursery-Pro</a>.</p>
+      <p>Choose a project or create a <a href="Templates/Brand-Profile.md">brand profile</a>. Explore <a href="12-Research/Inspiration-Searches.md">workflow searches</a> and <a href="03-Content-Strategy/Worked-Examples.md">four examples</a>.</p>
     </section>
 
     <section id="cli">
       <h2>Use it with Claude, Codex, or any CLI</h2>
       <div class="grid">
-        <div class="card"><h3>Claude Code</h3><pre>cd /Users/macbookpro/Downloads/marketing-creative-os
+        <div class="card"><h3>Claude Code</h3><pre>cd ~/Documents/KnBase/marketing-creative-os
 claude</pre></div>
-        <div class="card"><h3>Codex CLI</h3><pre>cd /Users/macbookpro/Downloads/marketing-creative-os
+        <div class="card"><h3>Codex CLI</h3><pre>cd ~/Documents/KnBase/marketing-creative-os
 codex</pre></div>
       </div>
       <div class="card" style="margin-top:16px"><h3>First instruction to any agent</h3><pre>Work from this vault. Read README.md, AGENTS.md, SKILL.md, 01-Brand-Brain/MASTER-CONTEXT.md, and the relevant project notes before answering. Search the vault first, cite the file paths you used, separate facts from suggestions, and do not invent claims.</pre></div>
       <p>If the tool supports wiki commands, use:</p>
-      <pre>/wiki-query @marketing-creative-os What do we know about Nursery Pro's audience, voice, and approved claims?</pre>
+      <pre>/wiki-query What do we know about the selected brand’s audience, voice, and approved claims?</pre>
       <p>Otherwise say:</p>
-      <pre>Search this vault for Nursery Pro audience, voice, and approved claims. Cite the source paths. Separate what is known, what is a hypothesis, and what is missing.</pre>
+      <pre>Search this vault for the selected brand’s audience, voice, and approved claims. Cite the source paths. Separate what is known, what is a hypothesis, and what is missing.</pre>
       <h3>Include these four things in a request</h3>
       <div class="grid three"><div class="card"><h3>Goal</h3><p>What decision or deliverable is needed?</p></div><div class="card"><h3>Audience</h3><p>Who will read or use it?</p></div><div class="card"><h3>Format + constraints</h3><p>Channel, length, language, deadline, claims, and available assets.</p></div></div>
     </section>
@@ -125,7 +126,7 @@ codex</pre></div>
 
     <section id="rules">
       <h2>Approval and safety rules</h2>
-      <div class="callout warning"><strong>Human approval is required</strong> before publishing, spending money, changing public claims, or using customer or child-related information.</div>
+      <div class="callout warning"><strong>Human approval is required</strong> before publishing, spending money, changing public claims, or using private customer information.</div>
       <ul>
         <li>Use evidence from the vault or mark the claim for validation.</li>
         <li>Never invent testimonials, statistics, certifications, customer numbers, or product capabilities.</li>
@@ -146,11 +147,11 @@ codex</pre></div>
       </ol>
       <pre>PYTHONPATH=/Users/macbookpro/Documents/tools/obsidian-wiki \
 python3 -m obsidian_wiki.cli doctor \
---vault /Users/macbookpro/Downloads/marketing-creative-os
+--vault ~/Documents/KnBase/marketing-creative-os
 
 PYTHONPATH=/Users/macbookpro/Documents/tools/obsidian-wiki \
 python3 -m obsidian_wiki.cli sync \
---vault /Users/macbookpro/Downloads/marketing-creative-os</pre>
+--vault ~/Documents/KnBase/marketing-creative-os</pre>
       <p>If the wiki tool is unavailable, review the Markdown diff and commit the approved changes with Git.</p>
     </section>
   </main>

@@ -9,7 +9,7 @@ Create a useful, truthful video for a specific audience. Follow explicit user di
 For platform-specific short-form guidance (hooks, safe zones, pacing for Reels, TikTok, Shorts), use the `reel` skill alongside this one. This skill covers the whole pipeline: brief, script, capture, narration, edit, and verification of the exported file.
 
 ## Mandatory context
-Read `01-Brand-Brain/MASTER-CONTEXT.md`, relevant `02-Product-Marketing/` notes, and project context first.
+Read `01-Brand-Brain/MASTER-CONTEXT.md`, then only the selected brand’s context, relevant proof and approved corrections. Without a selected brand, stay generic. For channel work use `06-Platforms/Channel-Directions.md` and the relevant destination note.
 
 ## Truth
 Never invent capabilities, results, customers, endorsements, statistics, testimonials, partnerships, or product behavior. Distinguish evidence, assumptions and hypotheses.
@@ -49,3 +49,9 @@ Never invent capabilities, results, customers, endorsements, statistics, testimo
    - No visual artifacts, and no real names, emails, tokens, or customer data visible in any frame.
    - The final call to action is present and correct.
 10. Deliver the video, the source project or reproducible assets, the script, licence and source details for any third-party material, and a list of unverified claims and limitations. Stage for review unless the user has already authorized publication; follow project rules and user instructions.
+
+## Handoff
+
+For generated or mixed footage use `Templates/Production-Log.md`. Review one reference frame before costly motion. Keep source captures, editable overlays, clean master and aspect-specific exports distinct. Check rapid transitions and the last frame against source files in addition to sampled frames. If one shot fails, rerender or replace just that shot and inspect every affected cut.
+
+During scripting, plan how a listener will understand crucial visual changes without seeing them. Integrate them into narration or supply description. Caption essential sounds as well as speech. See [W3C media guidance](https://www.w3.org/WAI/media/av/).

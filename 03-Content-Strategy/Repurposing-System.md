@@ -1,7 +1,7 @@
 ---
 title: Repurposing System
 tags: [marketing,creative-os]
-updated: 2026-09-06
+updated: 2026-12-22
 ---
 
 # Repurposing System
@@ -25,3 +25,5 @@ Possible transformations:
 - Customer interview → anonymized insight post + approved testimonial creative.
 
 Each child asset must stand alone without requiring the original context.
+
+Choose distinct audience questions using [[06-Platforms/Channel-Directions]]. Check the whole set against [[09-Agent-Workflows/Campaign-Run]].

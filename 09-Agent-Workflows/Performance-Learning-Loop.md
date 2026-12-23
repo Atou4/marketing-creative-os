@@ -1,7 +1,7 @@
 ---
 title: Performance Learning Loop
 tags: [marketing,creative-os]
-updated: 2026-09-06
+updated: 2026-12-22
 ---
 
 # Performance Learning Loop
@@ -19,3 +19,5 @@ A learning should include:
 - what remains uncertain.
 
 Do not write “carousels work” from one strong carousel.
+
+Reconcile [[Templates/Production-Log]] against actual asset versions before comparing outcomes. Distinguish an editorial correction from a measured result.

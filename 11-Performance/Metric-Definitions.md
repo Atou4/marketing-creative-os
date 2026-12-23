@@ -1,10 +1,18 @@
 ---
 title: Metric Definitions
 tags: [marketing,creative-os]
-updated: 2026-09-06
+updated: 2026-12-23
 ---
 
 # Metric Definitions
+
+## Comparison check
+
+Show the raw counts and name the denominator. Compare like platform, audience, distribution, metric definition and elapsed window. Mark unspecified distribution unknown. Report unmatched rates separately and leave the winner undecided. Define a qualified question in the brief, for example a specific question about suitability or next steps. Count relevant questions consistently and exclude spam and duplicates.
+
+## Production cost
+
+Read [[Templates/Production-Log]]. Sum unique settled charges including failed jobs. Divide by distinct accepted final deliverables. Exclude supporting files and open reservations from this ratio. Available budget is the cap less settled charges and active reservations. Check the quote against that separate balance.
 
 Define metrics consistently before comparing content.
 

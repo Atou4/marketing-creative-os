@@ -1,7 +1,7 @@
 ---
 title: Marketing Creative OS
 tags: [marketing, creative-os]
-updated: 2026-09-06
+updated: 2026-12-22
 ---
 
 # Marketing Creative OS
@@ -20,7 +20,9 @@ This repository is public so the structure can be shared. Do not put secrets, pr
 4. Open the relevant project in `13-Projects/`.
 5. Before creating anything, ask an agent to search the vault and cite the notes it used.
 
-For Nursery Pro, start with [[01-Brand-Brain/Nursery-Pro-Brand-Identity]], then read `13-Projects/Nursery-Pro/00-Project-Brief.md` and the project’s content, matrix, and creative-direction notes.
+Start with [[00-Home/Content-Studio]] and [[Templates/Brand-Profile]]. Use [[12-Research/Inspiration-Searches]] for examples.
+
+For multi-channel work, follow [[09-Agent-Workflows/Campaign-Run]]. See [[12-Research/Ronin-and-Herk]] for the comparison and [[06-Platforms/Channel-Directions]] for examples.
 
 ## The simple workflow
 
@@ -37,7 +39,7 @@ You do not need to know a special command language. Give the agent the vault pat
 ### Claude Code
 
 ```bash
-cd /Users/macbookpro/Downloads/marketing-creative-os
+cd ~/Documents/KnBase/marketing-creative-os
 claude
 ```
 
@@ -48,7 +50,7 @@ Then use a prompt such as:
 ### Codex CLI
 
 ```bash
-cd /Users/macbookpro/Downloads/marketing-creative-os
+cd ~/Documents/KnBase/marketing-creative-os
 codex
 ```
 
@@ -56,7 +58,7 @@ Use the same instruction. Codex can also edit notes when explicitly asked, but i
 
 ### Any other CLI or local agent
 
-Point the tool at `/Users/macbookpro/Downloads/marketing-creative-os` and ask it to:
+Point the tool at `~/Documents/KnBase/marketing-creative-os` and ask it to:
 
 1. Read `README.md`, `AGENTS.md`, and `SKILL.md`.
 2. Read `01-Brand-Brain/MASTER-CONTEXT.md`.
@@ -67,12 +69,12 @@ Point the tool at `/Users/macbookpro/Downloads/marketing-creative-os` and ask it
 If the tool supports the Obsidian wiki commands, a targeted query can be written as:
 
 ```text
-/wiki-query @marketing-creative-os What do we know about Nursery Pro's audience, voice, and approved claims?
+/wiki-query What do we know about the selected brand’s audience, voice, and approved claims?
 ```
 
 If it does not support that command, use plain language:
 
-> Search this vault for Nursery Pro audience, voice, and approved claims. Read the source notes, cite each file path, and tell me what is known, what is only a hypothesis, and what is missing.
+> Search this vault for the selected brand’s audience, voice, and approved claims. Read the source notes, cite each file path, and tell me what is known, what is only a hypothesis, and what is missing.
 
 ## How to ask good questions
 
@@ -178,7 +180,7 @@ Always load the brand context first. Never let an image or copy generator decide
 
 ## Approval and safety rules
 
-Drafting and reviewing can be assisted. Publishing, spending money, changing public claims, and using customer or child-related information still require a human decision.
+Drafting and reviewing can be assisted. Publishing, spending money, changing public claims, and using private customer information still require a human decision.
 
 Before approving work, check:
 
@@ -198,7 +200,7 @@ Before approving work, check:
    ```bash
    PYTHONPATH=/Users/macbookpro/Documents/tools/obsidian-wiki \
    python3 -m obsidian_wiki.cli doctor \
-   --vault /Users/macbookpro/Downloads/marketing-creative-os
+   --vault ~/Documents/KnBase/marketing-creative-os
    ```
 
 5. Sync only after review:
@@ -206,14 +208,10 @@ Before approving work, check:
    ```bash
    PYTHONPATH=/Users/macbookpro/Documents/tools/obsidian-wiki \
    python3 -m obsidian_wiki.cli sync \
-   --vault /Users/macbookpro/Downloads/marketing-creative-os
+   --vault ~/Documents/KnBase/marketing-creative-os
    ```
 
 If the wiki tool is not installed, simply review the Markdown diff and commit it with Git after approval.
-
-## Nursery Pro note
-
-Nursery Pro material lives in `13-Projects/Nursery-Pro/`. Its brand assets and logo references are in [[01-Brand-Brain/Nursery-Pro-Brand-Identity]]. The current mobile app icon and Eggy artwork are identified there, and the older logo with hands and legs is preserved as a legacy reference. Use the project claims and product notes before writing public-facing copy.
 
 ## Backup and contribution
 
