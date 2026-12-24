@@ -38,4 +38,4 @@ For a campaign, multiple outputs or a recurring workflow, follow `09-Agent-Workf
 - Review: `10-Agent-Skills/creative-review/SKILL.md`
 - Performance retro: `10-Agent-Skills/performance-retro/SKILL.md`
 
-Always load `01-Brand-Brain/MASTER-CONTEXT.md` first, then the relevant project context. Never let the renderer decide strategy by default.
+Always load `01-Brand-Brain/MASTER-CONTEXT.md` first, then the relevant project context. If the master context is still a blank template and the requested brand has no project, use the brand and facts in the request as the project context, and do not load another brand’s files. Never let the renderer decide strategy by default.

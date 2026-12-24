@@ -40,7 +40,7 @@ Pick a business outcome, a leading indicator, a harm to watch for and a review w
 | Show the work | Cleared process | Watch the edge on the second pass. | Inspect or try | Footage fails to show the change |
 | Answer a question | Permissioned question or paraphrase | What happens after you book? | Take next step | Process or terms change |
 
-Before handing off, list what is approved, provisional, missing or expired. A blank profile authorizes exploratory concepts only. Keep project proof, customer language, approved assets, negative examples and results separate from shared instructions.
+Before handing off, list what is approved, provisional, missing or expired. A blank profile authorizes exploratory concepts only, except that facts the current request explicitly marks as verified can support finished drafts for that task (see `01-Brand-Brain/Claims-Whitelist.md`). Keep project proof, customer language, approved assets, negative examples and results separate from shared instructions.
 
 ## Project entry note
 

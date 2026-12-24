@@ -19,6 +19,10 @@ Never invent claims, testimonials, data, customer stories, partnerships, or prod
 7. Run Creative QA.
 8. Deliver final asset brief + caption + source angle + alt-text suggestion.
 
+## Text-only posts and notices
+
+When the piece needs no graphic (a group post, a LinkedIn post, a service notice), skip the ratio in step 1, steps 4 to 6 and the alt-text in step 8, and skip the composition handoff below. Keep one message, the Truth rule and Creative QA. Check the destination’s community or partner norms. For a service notice, also confirm the date, time window, timezone, what stops working and what still works offline, and draft one version instead of 3 hooks.
+
 ## Handoff
 
 Choose the composition that makes the promise easiest to inspect at feed size. Deliver an editable copy layer and clean background when rendering allows. Use exact supplied marks and product images. For a hook-only test lock background, crop, offer and CTA. Name the changed line and asset version.

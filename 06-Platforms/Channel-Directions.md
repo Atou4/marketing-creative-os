@@ -13,6 +13,8 @@ These are editorial starting points. Select only the relevant rows. Check curren
 
 Fictional source for all rows — an uncut workshop demonstration of two different folds for a paper box. Both use one sheet. No claim about speed, strength or sustainability has been established. Voice is calm and curious. The sample lines are original drafts.
 
+The table is an example, not a template. Carry over the decision each row shows (a distinct audience need and payoff), not its wording, workshop exercise or teaching angle. For another brand, work out each channel’s job from that audience’s real concern. A shopkeepers’ Facebook group, for instance, may need a practical tip or a peer question instead of a lesson.
+
 | Channel | Audience need and tone | Opening or shot | Distinct payoff and action |
 |---|---|---|---|
 | [[06-Platforms/X]] | Peer debating a tradeoff, concise | “Would you hide the seam if it added a fold?” | Show both finishes. Invite a reason for choosing one. |
