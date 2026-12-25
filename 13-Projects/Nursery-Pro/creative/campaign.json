@@ -1,0 +1,20 @@
+{
+ "carousel": [
+  {"layout": "scene", "title": "Gérer sa crèche, sereinement.", "body": "Une application pour vos équipes et les parents."},
+  {"layout": "feature", "title": "Chaque éducateur retrouve ses classes.", "body": "Les classes et les enfants qui lui sont autorisés.", "shot": "classes"},
+  {"layout": "feature", "title": "La sieste, notée pour toute la classe.", "body": "Ou seulement pour certains enfants.", "shot": "sleep"},
+  {"layout": "text", "title": "Les parents suivent la journée.", "body": "Présences, mises à jour autorisées et historique de leur enfant. Et ils écrivent à la crèche."},
+  {"layout": "scene", "title": "Vous dirigez une crèche ?", "body": "Écrivez-nous pour une démo."}
+ ],
+ "reel": [
+  {"layout": "scene", "title": "Gérer sa crèche, sereinement.", "body": "Présences, soins et nouvelles du jour."},
+  {"layout": "feature", "title": "Vos équipes, leurs classes autorisées.", "body": "Présences comprises.", "shot": "classes"},
+  {"layout": "feature", "title": "La sieste, pour toute la classe.", "body": "Ou certains enfants.", "shot": "sleep"},
+  {"layout": "scene", "title": "Une démo ?", "body": "Écrivez-nous."}
+ ],
+ "posts": {
+  "facebook": {"layout": "scene", "title": "Siestes, présences, nouvelles du jour : qui note quoi ?", "body": "Directrices, directeurs : parlons-en."},
+  "linkedin": {"layout": "scene", "title": "How does the day travel from classroom to family?", "body": "NurseryPRO: a mobile app for teachers and parents."},
+  "parents-ar": {"layout": "text", "lang": "ar", "title": "يومُ طفلكم، أقربُ إليكم.", "body": "تابعوا التحديثات اليومية المصرّح لكم بها، واطّلعوا على حضور طفلكم، وراسلوا الحضانة. سنوافيكم لاحقًا بطريقة الوصول إلى التطبيق."}
+ }
+}

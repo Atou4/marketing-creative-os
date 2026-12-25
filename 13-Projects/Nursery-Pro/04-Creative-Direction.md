@@ -6,6 +6,8 @@ updated: 2026-09-06
 
 # Nursery Pro — Social Creative Direction
 
+**Approved look (2026-12-25):** Eggy world. See `06-Approved-Style.md`; it takes precedence over the building blocks below where they differ.
+
 ## Ratio
 **80% modern/professional product company + 20% childhood warmth.**
 

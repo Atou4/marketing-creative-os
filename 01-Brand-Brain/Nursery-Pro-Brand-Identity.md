@@ -100,6 +100,8 @@ Good uses:
 - small visual cue beside a product explanation;
 - campaign artwork with generous negative space.
 
+Approved social look (2026-12-25): **Eggy world**, see `13-Projects/Nursery-Pro/06-Approved-Style.md`. Eggy is large on covers and Reel open/close frames and appears only as a small window on feature frames.
+
 Avoid:
 
 - repeating Eggy in every section;

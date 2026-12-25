@@ -36,3 +36,7 @@
 - Autonomous research, drafting, analysis, formatting and QA are acceptable.
 - Publishing, ad spend, regulated claims, irreversible actions, and high-reputation-risk content require human approval unless the project explicitly defines a safer approved policy.
 - Recurring loops need cadence, trigger, state/dedupe, self-check, stop condition, and output.
+
+## Decisions write back
+- When the user picks, rejects or changes a style, layout, hook or channel approach, record it in the same turn on the project's page (for a look, `13-Projects/<project>/06-Approved-Style.md` and its tokens file), with the date. Do not wait to be asked. Record only what the user said; approving a look does not approve posts or claims.
+- Before making creative, read the project's approved style. If the project has a `creative/render.py`, produce visuals with it and re-run it after any copy or style change.
